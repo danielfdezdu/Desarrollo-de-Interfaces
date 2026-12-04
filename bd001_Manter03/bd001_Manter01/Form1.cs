@@ -28,7 +28,7 @@ namespace bd001_Manter01
         static string nomerutaBD = "D:\\Daniel_Fernandez\\Desarrollo-de-Interfaces\\bd001_Manter02\\Negocio.mdb";
 
         clsBD oBaseDatos = new clsBD(nomerutaBD);
-        clsCliente oCliente;
+        clsCliente oCliente = new clsCliente();
 
         private void Form1_Load(object sender, EventArgs e)
         {

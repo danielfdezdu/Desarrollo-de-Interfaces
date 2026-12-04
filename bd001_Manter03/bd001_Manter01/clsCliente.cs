@@ -65,6 +65,7 @@ namespace bd001_Manter01
                 _apelido2 = value;
             }
         }
+        #endregion
 
         public void engadirCliente(clsBD oBaseDatos)
         {
