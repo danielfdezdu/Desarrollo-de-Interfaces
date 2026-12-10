@@ -28,7 +28,18 @@ namespace bd005_Parroquias
 
         private void txbBuscar_TextChanged(object sender, EventArgs e)
         {
-            oParroquia.buscarTexto
+            oParroquia.Texto = txbBuscar.Text;
+            dsCoincidencias = oParroquia.buscarTexto(oBaseDatos);
+
+            lbxResultado.Items.Clear();
+            lblContador.Text = dsCoincidencias.Tables[0].Rows.Count.ToString();
+            for (int i = 0; i < dsCoincidencias.Tables[0].Rows.Count; i++)
+            {
+                lbxResultado.Items.Add(string.Format("{0, -25}{1, -25}{2}",
+                                                        dsCoincidencias.Tables[0].Rows[i][0],
+                                                        dsCoincidencias.Tables[0].Rows[i][1],
+                                                        dsCoincidencias.Tables[0].Rows[i][2]));
+            }
         }
     }
 }

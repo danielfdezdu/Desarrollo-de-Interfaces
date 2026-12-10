@@ -18,12 +18,15 @@ namespace bd005_Parroquias
         }
 
         // metódo que busque el <<Texto>> dentro del nombre Parroquia o del nombre Concello
-        public void buscarTexto(clsBD oBaseDatos)
+        public System.Data.DataSet buscarTexto(clsBD oBaseDatos)
         {
             string cadenaSQL;
-            cadenaSQL = string.Format("SELECT * FROM Parroquias INNER JOIN Concellos ON Parroquias.IdConcello = Concellos.IdConcello");
+            cadenaSQL = string.Format(@"SELECT Parroquias.Parroquia, Parroquias.Advocacion, Concellos.Concello
+                                        FROM Parroquias INNER JOIN Concellos ON Parroquias.IdConcello = Concellos.IdConcello
+                                        WHERE Parroquias.Parroquia like '%{0}%'
+                                        OR Concellos.Concello like '%{0}%'", this.Texto);
 
-            oBaseDatos.operacionesSelect(cadenaSQL);
+            return oBaseDatos.operacionesSelect(cadenaSQL);
         }
     }
 }
