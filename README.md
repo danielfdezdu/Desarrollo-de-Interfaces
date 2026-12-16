@@ -1,5 +1,5 @@
 
-![Logo](https://files.catbox.moe/lr8pu6.png)
+![Logo](https://files.catbox.moe/uvmtdq.jpg)
 
 
 ## 📑 Descripción del Repositorio
