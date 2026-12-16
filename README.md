@@ -14,6 +14,7 @@ Repositorio que recopila las prácticas, proyectos y ejercicios realizados en el
 ## 🛠️ Tecnologías y Herramientas
 
 - **Lenguajes:** C#
+- **Bases de Datos:** Acccess
 - **Entorno de Desarrollo (IDE):** Visual Studio
 
 ## 👨‍💻 Autor
