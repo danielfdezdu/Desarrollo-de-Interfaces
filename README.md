@@ -1,5 +1,5 @@
 
-![Logo](https://files.catbox.moe/uvmtdq.jpg)
+![Logo](https://user77102.na.imgto.link/public/20261216/051a9852a66a46a8e690ad5d-68277.avif)
 
 
 ## 📑 Descripción del Repositorio
