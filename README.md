@@ -1,5 +1,5 @@
 
-![Logo](https://files.catbox.moe/lr8pu6.png)
+![Logo](https://user77102.na.imgto.link/public/20261216/704add0df7d1571eec51a692-68278.avif)
 
 
 ## 📑 Descripción del Repositorio
@@ -14,6 +14,7 @@ Repositorio que recopila las prácticas, proyectos y ejercicios realizados en el
 ## 🛠️ Tecnologías y Herramientas
 
 - **Lenguajes:** C#
+- **Bases de Datos:** Acccess
 - **Entorno de Desarrollo (IDE):** Visual Studio
 
 ## 👨‍💻 Autor
