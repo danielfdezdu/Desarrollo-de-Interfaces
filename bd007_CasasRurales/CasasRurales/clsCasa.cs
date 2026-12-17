@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace CasasRurales
+namespace bd007_CasasRurales
 {
     class clsCasa
     {
@@ -64,9 +64,18 @@ namespace CasasRurales
         }
         #endregion
 
-        public System.Data.DataSet leerCasas(clsCasa)
+        public System.Data.DataSet leerCasas(clsBD oBaseDatos)
         {
+            string cadenaSQL = "Select * from CasasTR";
+            return oBaseDatos.operacionesSelect(cadenaSQL);
+        }
 
+        public void valorarPropiedades(System.Data.DataSet ds, int fila)
+        {
+            this.IdCtr = Convert.ToInt32(ds.Tables[0].Rows[fila][0]);
+            this.Nome = ds.Tables[0].Rows[fila][1].ToString();
+            this.Titular = ds.Tables[0].Rows[fila][2].ToString();
+            this.Localidade = ds.Tables[0].Rows[fila][3].ToString();
         }
 
     }

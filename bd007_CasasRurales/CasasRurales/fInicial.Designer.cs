@@ -1,4 +1,4 @@
-﻿namespace CasasRurales
+﻿namespace bd007_CasasRurales
 {
     partial class fInicial
     {
@@ -85,6 +85,7 @@
             this.cbxCasasRurales.Name = "cbxCasasRurales";
             this.cbxCasasRurales.Size = new System.Drawing.Size(484, 32);
             this.cbxCasasRurales.TabIndex = 29;
+            this.cbxCasasRurales.SelectedIndexChanged += new System.EventHandler(this.cbxCasasRurales_SelectedIndexChanged);
             // 
             // Label3
             // 

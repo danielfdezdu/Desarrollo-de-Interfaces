@@ -1,10 +1,11 @@
-﻿using System;
+﻿using bd007_CasasRurales;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace CasasRurales
+namespace bd007_CasasRurales
 {
     static class Program
     {

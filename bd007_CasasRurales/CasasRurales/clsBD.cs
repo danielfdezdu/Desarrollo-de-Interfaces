@@ -7,7 +7,7 @@ using System.Data;
 using System.Data.OleDb;
 using System.Windows.Forms;
 
-namespace bd07_CasasRurales
+namespace bd007_CasasRurales
 {
     class clsBD
     {
