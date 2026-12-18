@@ -44,6 +44,7 @@ namespace bd007_CasasRurales
             lblLocalidade.Text = oCasa.Localidade;
 
             verPanelServicios();
+            btModificar.Enabled = true;
         }
 
         private void verPanelServicios()
@@ -52,8 +53,35 @@ namespace bd007_CasasRurales
             dsServicios = oServicio.leerServiciosCasa(oBaseDatos);
             oServicio.valorarPropiedades(dsServicios);
 
-            gbxServizos
+            string[] nomesImaxes = { "restaurante.gif", "cafeteria.gif" , "television.gif" , "parking.gif" ,
+                                     "minusvalidos.gif", "aire.gif", "medico.gif" };
+
+            gbxServizos.Controls.Clear();
+
+            int x = 30;
+            for (int i = 0; i < oServicio.Servicios.GetLength(0); i++)
+            {
+                if (oServicio.Servicios[i] == "S")
+                {
+                    PictureBox pbx = new PictureBox()
+                    {
+                        Size = new Size(40, 40),
+                        Location = new Point(x, 30),
+                        SizeMode = PictureBoxSizeMode.StretchImage,
+                        Image = Image.FromFile("D:\\Daniel_Fernandez\\Desarrollo-de-Interfaces\\bd007_CasasRurales\\imaxes\\" + nomesImaxes[i])
+                    };
+                    gbxServizos.Controls.Add(pbx);
+                    x += 50;
+                }
+            }
         }
 
+        private void btModificar_Click(object sender, EventArgs e)
+        {
+            fServicios fs = new fServicios(oServicio, oBaseDatos);
+            fs.ShowDialog();
+
+            verPanelServicios();
+        }
     }
 }

@@ -67,6 +67,7 @@
             this.btModificar.Size = new System.Drawing.Size(160, 32);
             this.btModificar.TabIndex = 31;
             this.btModificar.Text = "Modificar Oferta";
+            this.btModificar.Click += new System.EventHandler(this.btModificar_Click);
             // 
             // gbxServizos
             // 

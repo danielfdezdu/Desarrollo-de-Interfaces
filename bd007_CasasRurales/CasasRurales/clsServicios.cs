@@ -47,13 +47,20 @@ namespace bd007_CasasRurales
 
         public void valorarPropiedades(System.Data.DataSet ds)
         {
-            this.IdCtr = Convert.ToInt32(ds.Tables[0].Rows[fila][0]);
-
-            for(int i = 0; i < _servicios.GetLength(0); i++)
+            for(int i = 1; i < ds.Tables[0].Columns.Count; i++)
             {
-                this.Servicios[1] = ds.Tables[0].Rows[0][i + 1].ToString(); // i + 1 porque empieza en 0
+                this.Servicios[i-1] = ds.Tables[0].Rows[0][i].ToString(); // i + 1 porque empieza en 0
             }
         }
 
+        public void modificarServicios(clsBD oBaseDatos)
+        {
+            string cadenaSQL;
+            cadenaSQL = string.Format(@"update servicios set Restaurante = '{0}', Cafeteria = '{1}', 
+                                                             Television = '{2}', Aparcadoiro = '{3}', Minusvalidos = '{4}', Aire = '{5}', Medico = '{6}' where idCtr = {7}",
+                                                             this.Servicios[0], this.Servicios[1], this.Servicios[2], this.Servicios[3],
+                                                             this.Servicios[4], this.Servicios[5], this.Servicios[6], this.IdCtr);
+            oBaseDatos.operacionesNonSelect(cadenaSQL, "update");
+        }
     }
 }

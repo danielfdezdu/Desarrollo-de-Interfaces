@@ -1,4 +1,4 @@
-﻿namespace CasasRurales
+﻿namespace bd007_CasasRurales
 {
     partial class fServicios
     {
@@ -62,6 +62,7 @@
             this.btAceptarModificar.Name = "btAceptarModificar";
             this.btAceptarModificar.Size = new System.Drawing.Size(32, 32);
             this.btAceptarModificar.TabIndex = 73;
+            this.btAceptarModificar.Click += new System.EventHandler(this.btAceptarModificar_Click);
             // 
             // btCancelarModificar
             // 
@@ -70,6 +71,7 @@
             this.btCancelarModificar.Name = "btCancelarModificar";
             this.btCancelarModificar.Size = new System.Drawing.Size(32, 32);
             this.btCancelarModificar.TabIndex = 72;
+            this.btCancelarModificar.Click += new System.EventHandler(this.btCancelarModificar_Click);
             // 
             // chb_07
             // 
@@ -236,6 +238,7 @@
             this.Controls.Add(this.lbletiqueta);
             this.Name = "fServicios";
             this.Text = "fServicios";
+            this.Load += new System.EventHandler(this.fServicios_Load);
             ((System.ComponentModel.ISupportInitialize)(this.PictureBox8)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.PictureBox7)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.PictureBox6)).EndInit();
