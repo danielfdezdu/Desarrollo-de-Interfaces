@@ -1,5 +1,5 @@
 
-![Logo](https://user77102.na.imgto.link/public/20261216/704add0df7d1571eec51a692-68278.avif)
+![Logo](https://user77102.na.imgto.link/public/20261219/1be3890a89ef96c3366302e8-68773.avif)
 
 
 ## 📑 Descripción del Repositorio
